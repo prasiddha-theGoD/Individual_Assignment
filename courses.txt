@@ -1,0 +1,5 @@
+CS101,Java Programming,Introduction to Java programming language
+CS201,Database Management Systems,Fundamentals of database design and SQL
+CS301,Python Programming,Python language and its applications
+CS401,Web Development,HTML
+CS501,Data Structures,Fundamental data structures and algorithms
